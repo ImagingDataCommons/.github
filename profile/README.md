@@ -14,10 +14,11 @@ The [National Cancer Institute Imaging Data Commons (IDC)](https://portal.imagin
 * Commercial-friendly licensing: >95% of data covered by CC-BY license
 * Cloud-based: Data available from both Google and AWS public buckets
 * Standardized data: All images and derived data harmonized into DICOM format
+* Powerful tools: visualization, portal, SQL, REST, CLI, MCP, agent skill
 
 ## Getting Started
 To begin using IDC:
-* Check out [imaging-data-commons-skill](https://github.com/ImagingDataCommons/imaging-data-commons-skill) - a plugin for your LLM agent that offers natural language interface to interacting with IDC
+* Set up your assistant with IDC hosted MCP connector and agent skill [https://learn.canceridc.dev/agents](https://learn.canceridc.dev/agents)
 * Visit our official website https://portal.imaging.datacommons.cancer.gov/
 * Explore our [Getting started guide](https://learn.canceridc.dev/getting-started-with-idc) in the IDC Documentation
 * Join the [IDC User Forum](https://discourse.canceridc.dev/) for community support and discussions
